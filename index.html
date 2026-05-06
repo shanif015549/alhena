@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Birthday Surprise</title>
+
+  <style>
+    body{
+      margin:0;
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg,#ff758c,#ff7eb3);
+      font-family:Arial;
+    }
+
+    button{
+      padding:20px 40px;
+      font-size:25px;
+      border:none;
+      border-radius:50px;
+      cursor:pointer;
+      background:white;
+      color:#ff4f81;
+      transition:0.3s;
+    }
+
+    button:hover{
+      transform:scale(1.1);
+    }
+  </style>
+</head>
+
+<body>
+
+<button onclick="startSurprise()">
+🎂 Start Birthday Surprise
+</button>
+
+<script>
+function startSurprise(){
+   window.location.href = "Birthday-Website/index.html";
+}
+</script>
+
+</body>
+</html>
